@@ -1,0 +1,184 @@
+AGENTS CODEX INSTRUCTIONS — TIMEBOX PRODUCTIVITY SYSTEM
+
+This file defines architecture rules for Codex when generating code.
+
+------------------------------------
+TECH STACK
+------------------------------------
+
+Backend
+Laravel 12
+PHP 8.2
+MySQL
+
+Frontend
+React
+TypeScript
+Material UI
+Tailwind CSS
+Vite
+
+Authentication
+Laravel Sanctum
+
+------------------------------------
+ARCHITECTURE RULES
+------------------------------------
+
+Backend must follow:
+
+Repository Pattern
+Service Layer
+Form Request Validation
+API Resource Responses
+
+Controllers must be thin.
+
+Business logic must be in Services.
+
+Database access must be inside Repositories.
+
+
+------------------------------------
+BACKEND STRUCTURE
+------------------------------------
+
+app/
+Services/
+Repositories/
+Repositories/Contracts
+Repositories/Eloquent
+Http/Controllers/Api
+Http/Requests
+Http/Resources
+Models
+Helpers
+Enums
+
+
+------------------------------------
+FRONTEND STRUCTURE
+------------------------------------
+
+resources/js/
+
+api/
+components/
+features/
+hooks/
+layouts/
+pages/
+stores/
+types/
+utils/
+
+Each feature must contain:
+
+components
+pages
+api
+types
+hooks
+
+
+------------------------------------
+CORE MODULES
+------------------------------------
+
+Auth
+Tasks
+Habits
+Goals
+Projects
+Timebox
+Calendar
+Rewards
+Analytics
+Notes
+Settings
+
+
+------------------------------------
+CODING RULES
+------------------------------------
+
+Use TypeScript for React.
+
+Use API Resources for responses.
+
+Use validation requests for all APIs.
+
+Use services for business logic.
+
+Use repositories for database access.
+
+Avoid fat controllers.
+
+
+------------------------------------
+DAILY PRODUCTIVITY ENGINE
+------------------------------------
+
+Daily system combines:
+
+Tasks
+Habits
+Timeboxes
+Goals
+Rewards
+Daily reflection
+
+Each day produces:
+
+Productivity Score
+Reward Points
+Completion Stats
+
+
+------------------------------------
+REWARD RULES
+------------------------------------
+
+Complete task: +10
+Priority task: +15
+Good habit: +5
+Miss task: -8
+Bad habit: -5
+
+
+------------------------------------
+PRODUCTIVITY SCORE FORMULA
+------------------------------------
+
+Task completion 40%
+Habit completion 25%
+Bad habit avoidance 15%
+Goal progress 10%
+Timebox completion 10%
+
+
+------------------------------------
+EMAIL AUTOMATION
+------------------------------------
+
+Two automated emails:
+
+Start of Day
+End of Day
+
+Use:
+
+Laravel Scheduler
+Queue Jobs
+Mailables
+
+
+------------------------------------
+IMPORTANT
+------------------------------------
+
+Codex must implement modules phase-by-phase.
+
+Never generate the entire project in a single step.
+
+Always follow repository pattern and service architecture.
